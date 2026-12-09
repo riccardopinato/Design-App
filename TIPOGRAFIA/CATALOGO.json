@@ -553,45 +553,60 @@
       "name": "DM Serif Display",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg6oxakAAmJdi.webp"
       ],
       "category": "serif",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/DM+Serif+Display",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/dmserifdisplay/OFL.txt",
+        "blob_sha": "be384f0ec9b54c6fed236106d3f6dfa029780b1b"
+      }
     },
     {
       "id": "FONT-039",
       "name": "DM Mono",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg6oxakAAmJdi.webp"
       ],
       "category": "monospace",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/DM+Mono",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/dmmono/OFL.txt",
+        "blob_sha": "01450afc0769581ef9548569b1214d88ee28cd1a"
+      }
     },
     {
       "id": "FONT-040",
       "name": "DM Sans",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg6oxakAAmJdi.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/DM+Sans",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/dmsans/OFL.txt",
+        "blob_sha": "4430b85ac62998e2edb914360f9ebdfe43f4deaa"
+      }
     },
     {
       "id": "FONT-041",
@@ -801,15 +816,20 @@
       "name": "Urbanist",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg75BbYAAnRzl.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Urbanist",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/urbanist/OFL.txt",
+        "blob_sha": "828d6f7cb00f110ebfeffb0bcf1fe43312f53d3f"
+      }
     },
     {
       "id": "FONT-056",
@@ -831,15 +851,20 @@
       "name": "Montserrat",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg80dbkAAHBBU.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Montserrat",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/montserrat/OFL.txt",
+        "blob_sha": "fe576a2ee1f96353b05d030c0b7620d525cc53a8"
+      }
     },
     {
       "id": "FONT-058",
@@ -866,15 +891,20 @@
       "name": "Poppins",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg80dbkAAHBBU.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Poppins",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/poppins/OFL.txt",
+        "blob_sha": "76df3b565672e3248a5715339d092d4cb6c75019"
+      }
     },
     {
       "id": "FONT-060",
@@ -1122,15 +1152,20 @@
       "name": "Raleway",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg-9taEAEMQ7A.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Raleway",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/raleway/OFL.txt",
+        "blob_sha": "a6b73db200c56a3b2b659f01948fd1b3baca91d5"
+      }
     },
     {
       "id": "FONT-077",
@@ -1152,15 +1187,20 @@
       "name": "Rubik",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg-9taEAEMQ7A.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Rubik",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/rubik/OFL.txt",
+        "blob_sha": "03af63b533942ef3bb9919f81138fde8824d4554"
+      }
     },
     {
       "id": "FONT-079",
