@@ -540,14 +540,18 @@
       "name": "Clash Display",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_IDENTIFIED_TERMS_REVIEW_REQUIRED",
+      "license": "ITF_FREE_FONT_LICENSE",
       "previews": [
         "G_lg5uEbQAE21iF.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
-      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED",
+      "license_evidence": {
+        "source": "https://www.fontshare.com/fonts/clash-display",
+        "secondary": "https://fontier.ai/specimen/clash-display"
+      }
     },
     {
       "id": "FONT-035",
@@ -1367,13 +1371,17 @@
       "batch": 2,
       "origin": "USER_SELECTED",
       "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "license": "APPLE_SYSTEM_USE_ONLY",
       "previews": [
         "G_lg-9taEAEMQ7A.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
-      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED",
+      "license_evidence": {
+        "source": "https://developer.apple.com/documentation/technologyoverviews/managing-the-fonts-for-your-app",
+        "scope": "Use system APIs on Apple platforms; no bundled asset approved."
+      }
     },
     {
       "id": "FONT-081",
@@ -1549,28 +1557,38 @@
       "name": "Bagnard",
       "batch": 3,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "HRYE14wa8AACQao.webp"
       ],
       "category": "serif",
       "category_status": "PRELIMINARY",
-      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "sebsan/Bagnard",
+        "path": "OFL.txt",
+        "blob_sha": "47ad45ac21bb5cfe802007d0ef36ac36b0858176"
+      }
     },
     {
       "id": "FONT-092",
       "name": "Hikasami",
       "batch": 3,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "HRYE2Qwa0AA5vNf.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
-      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "hksm-app/font",
+        "path": "OFL.txt",
+        "blob_sha": "c8f1af2d9e2a46056ecaa6652155271624fb10c0"
+      }
     },
     {
       "id": "FONT-093",
