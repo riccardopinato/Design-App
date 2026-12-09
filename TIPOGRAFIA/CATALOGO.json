@@ -127,7 +127,11 @@
       ],
       "category": "display",
       "category_status": "PRELIMINARY",
-      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED",
+      "license_candidate_evidence": {
+        "source": "https://befonts.com/dakdo-font.html",
+        "scope": "Contradictory personal/commercial statements; original EULA required"
+      }
     },
     {
       "id": "FONT-008",
@@ -207,13 +211,17 @@
       "batch": 1,
       "origin": "USER_SELECTED",
       "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "license": "COMMERCIAL_APP_LICENSE_REQUIRED",
       "previews": [
         "HVDPMVwaAAANosK.webp"
       ],
       "category": "display",
       "category_status": "PRELIMINARY",
-      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED",
+      "license_evidence": {
+        "source": "https://www.creativefabrica.com/product/great-mango/view/multi-user",
+        "scope": "Listed license explicitly excludes mobile and web app embedding; separate permission required"
+      }
     },
     {
       "id": "FONT-013",
@@ -325,13 +333,18 @@
       "batch": 2,
       "origin": "USER_SELECTED",
       "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "license": "COMMERCIAL_APP_LICENSE_REQUIRED",
       "previews": [
         "G_lg4bNa0AAnCzB.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
-      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED",
+      "license_evidence": {
+        "source": "https://cotypefoundry.com/our-fonts/aeonik",
+        "scope": "Official family includes Pro; separate app terms indicated by secondary source",
+        "secondary": "https://allyouneedistaste.com/it/font/aeonik-pro/"
+      }
     },
     {
       "id": "FONT-020",
@@ -500,13 +513,17 @@
       "batch": 2,
       "origin": "USER_SELECTED",
       "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "license": "COMMERCIAL_APP_LICENSE_REQUIRED",
       "previews": [
         "G_lg5iuaIAA2kt6.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
-      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED",
+      "license_evidence": {
+        "source": "https://www.myfonts.com/products/heavy-benz-grotesk-438845/licenses/",
+        "scope": "Annual app license offered for up to 25000 registered users"
+      }
     },
     {
       "id": "FONT-030",
