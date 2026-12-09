@@ -1,0 +1,406 @@
+{
+  "next_id": 101,
+  "records": [
+    {
+      "id": "FONT-001",
+      "name": "Aeonik"
+    },
+    {
+      "id": "FONT-002",
+      "name": "PP Mondwest"
+    },
+    {
+      "id": "FONT-003",
+      "name": "Söhne Breit"
+    },
+    {
+      "id": "FONT-004",
+      "name": "PolySans"
+    },
+    {
+      "id": "FONT-005",
+      "name": "Google Sans"
+    },
+    {
+      "id": "FONT-006",
+      "name": "Exposure"
+    },
+    {
+      "id": "FONT-007",
+      "name": "Dakdo"
+    },
+    {
+      "id": "FONT-008",
+      "name": "Figtree"
+    },
+    {
+      "id": "FONT-009",
+      "name": "Plus Jakarta Display"
+    },
+    {
+      "id": "FONT-010",
+      "name": "TT Commons"
+    },
+    {
+      "id": "FONT-011",
+      "name": "TWK Lausanne"
+    },
+    {
+      "id": "FONT-012",
+      "name": "Great Mango"
+    },
+    {
+      "id": "FONT-013",
+      "name": "Telka"
+    },
+    {
+      "id": "FONT-014",
+      "name": "EFT Mechanical"
+    },
+    {
+      "id": "FONT-015",
+      "name": "Editor’s Note"
+    },
+    {
+      "id": "FONT-016",
+      "name": "PP Editorial New"
+    },
+    {
+      "id": "FONT-017",
+      "name": "MADE Sunflower"
+    },
+    {
+      "id": "FONT-018",
+      "name": "Denton"
+    },
+    {
+      "id": "FONT-019",
+      "name": "Aeonik Pro"
+    },
+    {
+      "id": "FONT-020",
+      "name": "Gilroy"
+    },
+    {
+      "id": "FONT-021",
+      "name": "Airbnb Cereal"
+    },
+    {
+      "id": "FONT-022",
+      "name": "Almarai"
+    },
+    {
+      "id": "FONT-023",
+      "name": "Anton"
+    },
+    {
+      "id": "FONT-024",
+      "name": "Product Sans"
+    },
+    {
+      "id": "FONT-025",
+      "name": "Balsamiq Sans"
+    },
+    {
+      "id": "FONT-026",
+      "name": "Tholoes"
+    },
+    {
+      "id": "FONT-027",
+      "name": "Be Vietnam Pro"
+    },
+    {
+      "id": "FONT-028",
+      "name": "Bebas Neue"
+    },
+    {
+      "id": "FONT-029",
+      "name": "Benz Grotesk"
+    },
+    {
+      "id": "FONT-030",
+      "name": "Bodoni 72"
+    },
+    {
+      "id": "FONT-031",
+      "name": "Big Shoulders Display"
+    },
+    {
+      "id": "FONT-032",
+      "name": "Instrument Serif"
+    },
+    {
+      "id": "FONT-033",
+      "name": "Cinzel"
+    },
+    {
+      "id": "FONT-034",
+      "name": "Clash Display"
+    },
+    {
+      "id": "FONT-035",
+      "name": "Darker Grotesque"
+    },
+    {
+      "id": "FONT-036",
+      "name": "Dela Gothic"
+    },
+    {
+      "id": "FONT-037",
+      "name": "DIN Condensed"
+    },
+    {
+      "id": "FONT-038",
+      "name": "DM Serif Display"
+    },
+    {
+      "id": "FONT-039",
+      "name": "DM Mono"
+    },
+    {
+      "id": "FONT-040",
+      "name": "DM Sans"
+    },
+    {
+      "id": "FONT-041",
+      "name": "Fahkwang"
+    },
+    {
+      "id": "FONT-042",
+      "name": "Founders Grotesk"
+    },
+    {
+      "id": "FONT-043",
+      "name": "Grifter"
+    },
+    {
+      "id": "FONT-044",
+      "name": "Helvetica Neue"
+    },
+    {
+      "id": "FONT-045",
+      "name": "Hiragino Sans"
+    },
+    {
+      "id": "FONT-046",
+      "name": "Impact"
+    },
+    {
+      "id": "FONT-047",
+      "name": "Kodchasan"
+    },
+    {
+      "id": "FONT-048",
+      "name": "Koulen"
+    },
+    {
+      "id": "FONT-049",
+      "name": "Krona One"
+    },
+    {
+      "id": "FONT-050",
+      "name": "Lantinghei TC"
+    },
+    {
+      "id": "FONT-051",
+      "name": "Lexend"
+    },
+    {
+      "id": "FONT-052",
+      "name": "Lexend Zetta"
+    },
+    {
+      "id": "FONT-053",
+      "name": "Libre Caslon Display"
+    },
+    {
+      "id": "FONT-054",
+      "name": "LiHei Pro"
+    },
+    {
+      "id": "FONT-055",
+      "name": "Urbanist"
+    },
+    {
+      "id": "FONT-056",
+      "name": "Manjari"
+    },
+    {
+      "id": "FONT-057",
+      "name": "Montserrat"
+    },
+    {
+      "id": "FONT-058",
+      "name": "Inter"
+    },
+    {
+      "id": "FONT-059",
+      "name": "Poppins"
+    },
+    {
+      "id": "FONT-060",
+      "name": "Alacrity Sans"
+    },
+    {
+      "id": "FONT-061",
+      "name": "Manrope"
+    },
+    {
+      "id": "FONT-062",
+      "name": "Meltbrown"
+    },
+    {
+      "id": "FONT-063",
+      "name": "Michroma"
+    },
+    {
+      "id": "FONT-064",
+      "name": "Mountain Daisy"
+    },
+    {
+      "id": "FONT-065",
+      "name": "Mugesta"
+    },
+    {
+      "id": "FONT-066",
+      "name": "Nohemi"
+    },
+    {
+      "id": "FONT-067",
+      "name": "Oswald"
+    },
+    {
+      "id": "FONT-068",
+      "name": "Overused Grotesk"
+    },
+    {
+      "id": "FONT-069",
+      "name": "Plus Jakarta Sans"
+    },
+    {
+      "id": "FONT-070",
+      "name": "PP Telegraf"
+    },
+    {
+      "id": "FONT-071",
+      "name": "PP Mori"
+    },
+    {
+      "id": "FONT-072",
+      "name": "PP Neue Machina"
+    },
+    {
+      "id": "FONT-073",
+      "name": "PP Neue Montreal"
+    },
+    {
+      "id": "FONT-074",
+      "name": "PP Radio Grotesk"
+    },
+    {
+      "id": "FONT-075",
+      "name": "Questrial"
+    },
+    {
+      "id": "FONT-076",
+      "name": "Raleway"
+    },
+    {
+      "id": "FONT-077",
+      "name": "Rubik One"
+    },
+    {
+      "id": "FONT-078",
+      "name": "Rubik"
+    },
+    {
+      "id": "FONT-079",
+      "name": "Satoshi"
+    },
+    {
+      "id": "FONT-080",
+      "name": "SF Pro"
+    },
+    {
+      "id": "FONT-081",
+      "name": "Unbounded"
+    },
+    {
+      "id": "FONT-082",
+      "name": "Spotify Mix"
+    },
+    {
+      "id": "FONT-083",
+      "name": "Termina"
+    },
+    {
+      "id": "FONT-084",
+      "name": "Pix Geist"
+    },
+    {
+      "id": "FONT-085",
+      "name": "Die Grotesk"
+    },
+    {
+      "id": "FONT-086",
+      "name": "PP NeueBit"
+    },
+    {
+      "id": "FONT-087",
+      "name": "Young Serif"
+    },
+    {
+      "id": "FONT-088",
+      "name": "Michelle"
+    },
+    {
+      "id": "FONT-089",
+      "name": "Bricolage Grotesque"
+    },
+    {
+      "id": "FONT-090",
+      "name": "Crimson Pro"
+    },
+    {
+      "id": "FONT-091",
+      "name": "Bagnard"
+    },
+    {
+      "id": "FONT-092",
+      "name": "Hikasami"
+    },
+    {
+      "id": "FONT-093",
+      "name": "Family"
+    },
+    {
+      "id": "FONT-094",
+      "name": "Nova Grotesk"
+    },
+    {
+      "id": "FONT-095",
+      "name": "Random Grotesque"
+    },
+    {
+      "id": "FONT-096",
+      "name": "Varino"
+    },
+    {
+      "id": "FONT-097",
+      "name": "Centurion"
+    },
+    {
+      "id": "FONT-098",
+      "name": "Stoner Sans"
+    },
+    {
+      "id": "FONT-099",
+      "name": "Slussen Super Family"
+    },
+    {
+      "id": "FONT-100",
+      "name": "Rodley"
+    }
+  ],
+  "policy": "Never recycle IDs; aliases require evidence."
+}

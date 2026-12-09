@@ -1,0 +1,2 @@
+# Contratto tipografico comune — proposta approvata
+Ruoli: DisplayFont, HeadingFont, BodyFont, UIFont, NumericFont, FallbackFont. Riutilizzare i token esistenti. Flutter: ThemeData/TextTheme e asset locali; Compose: Typography/FontFamily; Web: CSS custom properties e @font-face. Verificare licenza embedding, copertura locale, scaling, overflow, numeri tabulari, peso e screenshot comparabili. Nessuna modifica consumer automatica.
