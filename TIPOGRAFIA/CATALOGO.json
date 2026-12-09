@@ -1,0 +1,483 @@
+{
+  "schema_version": 1,
+  "expected_names_preliminary": 100,
+  "records": [
+    {
+      "name": "Aeonik",
+      "provisional_id": "FONT-001",
+      "batch": 1,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "PP Mondwest",
+      "provisional_id": "FONT-002",
+      "batch": 1,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Söhne Breit",
+      "provisional_id": "FONT-003",
+      "batch": 1,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "PolySans",
+      "provisional_id": "FONT-004",
+      "batch": 1,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Google Sans",
+      "provisional_id": "FONT-005",
+      "batch": 1,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Exposure",
+      "provisional_id": "FONT-006",
+      "batch": 1,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Dakdo",
+      "provisional_id": "FONT-007",
+      "batch": 1,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Figtree",
+      "provisional_id": "FONT-008",
+      "batch": 1,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Plus Jakarta Display",
+      "provisional_id": "FONT-009",
+      "batch": 1,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "TT Commons",
+      "provisional_id": "FONT-010",
+      "batch": 1,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "TWK Lausanne",
+      "provisional_id": "FONT-011",
+      "batch": 1,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Great Mango",
+      "provisional_id": "FONT-012",
+      "batch": 1,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Telka",
+      "provisional_id": "FONT-013",
+      "batch": 1,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "EFT Mechanical",
+      "provisional_id": "FONT-014",
+      "batch": 1,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Editor’s Note",
+      "provisional_id": "FONT-015",
+      "batch": 1,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "PP Editorial New",
+      "provisional_id": "FONT-016",
+      "batch": 1,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "MADE Sunflower",
+      "provisional_id": "FONT-017",
+      "batch": 1,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Inter",
+      "provisional_id": null,
+      "batch": 2,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Satoshi",
+      "provisional_id": null,
+      "batch": 2,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Manrope",
+      "provisional_id": null,
+      "batch": 2,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Instrument Serif",
+      "provisional_id": null,
+      "batch": 2,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Denton",
+      "provisional_id": null,
+      "batch": 2,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Clash Display",
+      "provisional_id": null,
+      "batch": 2,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "PP Neue Montreal",
+      "provisional_id": null,
+      "batch": 2,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Overused Grotesk",
+      "provisional_id": null,
+      "batch": 2,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Lexend",
+      "provisional_id": null,
+      "batch": 2,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Urbanist",
+      "provisional_id": null,
+      "batch": 2,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Pix Geist",
+      "provisional_id": null,
+      "batch": 2,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "PP NeueBit",
+      "provisional_id": null,
+      "batch": 2,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "DM Sans",
+      "provisional_id": null,
+      "batch": 2,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "DM Serif Display",
+      "provisional_id": null,
+      "batch": 2,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Nohemi",
+      "provisional_id": null,
+      "batch": 2,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Airbnb Cereal",
+      "provisional_id": null,
+      "batch": 2,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Spotify Mix",
+      "provisional_id": null,
+      "batch": 2,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Product Sans",
+      "provisional_id": null,
+      "batch": 2,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "SF Pro",
+      "provisional_id": null,
+      "batch": 2,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Aeonik Pro",
+      "provisional_id": null,
+      "batch": 2,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Plus Jakarta Sans",
+      "provisional_id": null,
+      "batch": 2,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "PP Neue Machina",
+      "provisional_id": null,
+      "batch": 2,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Young Serif",
+      "provisional_id": "FONT-87",
+      "batch": 3,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Michelle",
+      "provisional_id": "FONT-88",
+      "batch": 3,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Bricolage Grotesque",
+      "provisional_id": "FONT-89",
+      "batch": 3,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Crimson Pro",
+      "provisional_id": "FONT-90",
+      "batch": 3,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Bagnard",
+      "provisional_id": "FONT-91",
+      "batch": 3,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Hikasami",
+      "provisional_id": "FONT-92",
+      "batch": 3,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Family",
+      "provisional_id": "FONT-93",
+      "batch": 3,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Nova Grotesk",
+      "provisional_id": "FONT-94",
+      "batch": 3,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Random Grotesque",
+      "provisional_id": "FONT-95",
+      "batch": 3,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Varino",
+      "provisional_id": "FONT-96",
+      "batch": 3,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Centurion",
+      "provisional_id": "FONT-97",
+      "batch": 3,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Stoner Sans",
+      "provisional_id": "FONT-98",
+      "batch": 3,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Slussen Super Family",
+      "provisional_id": "FONT-99",
+      "batch": 3,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    },
+    {
+      "name": "Rodley",
+      "provisional_id": "FONT-100",
+      "batch": 3,
+      "origin": "USER_SELECTED",
+      "status": "REFERENCE_ONLY",
+      "license": "UNVERIFIED",
+      "preview": "NOT_ARCHIVED"
+    }
+  ]
+}
