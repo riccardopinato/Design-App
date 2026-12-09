@@ -21,13 +21,18 @@
       "batch": 1,
       "origin": "USER_SELECTED",
       "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "license": "COMMERCIAL_APP_LICENSE_REQUIRED",
       "previews": [
         "HY70TldbIAAIs4o.webp"
       ],
       "category": "display",
       "category_status": "PRELIMINARY",
-      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED",
+      "license_evidence": {
+        "catalog": "https://pangrampangram.com/products/fsp",
+        "terms": "https://pangrampangram.com/fr/pages/faq",
+        "scope": "App embedding requires separate app license; no purchase authorized"
+      }
     },
     {
       "id": "FONT-003",
@@ -228,14 +233,19 @@
       "batch": 1,
       "origin": "USER_SELECTED",
       "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "license": "COMMERCIAL_APP_LICENSE_REQUIRED",
       "previews": [
         "HVNhdFRbwAAalqb.webp",
         "HOuP2JBaoAAryQk.webp"
       ],
       "category": "serif",
       "category_status": "PRELIMINARY",
-      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED",
+      "license_evidence": {
+        "catalog": "https://pangrampangram.com/products/fsp",
+        "terms": "https://pangrampangram.com/fr/pages/faq",
+        "scope": "App embedding requires separate app license; no purchase authorized"
+      }
     },
     {
       "id": "FONT-017",
@@ -1161,13 +1171,18 @@
       "batch": 2,
       "origin": "USER_SELECTED",
       "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "license": "COMMERCIAL_APP_LICENSE_REQUIRED",
       "previews": [
         "G_lg942awAA6SaT.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
-      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED",
+      "license_evidence": {
+        "catalog": "https://pangrampangram.com/products/fsp",
+        "terms": "https://pangrampangram.com/fr/pages/faq",
+        "scope": "App embedding requires separate app license; no purchase authorized"
+      }
     },
     {
       "id": "FONT-071",
@@ -1175,14 +1190,19 @@
       "batch": 2,
       "origin": "USER_SELECTED",
       "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "license": "COMMERCIAL_APP_LICENSE_REQUIRED",
       "previews": [
         "G_lg-FhaUAE7f6_.webp",
         "HOaCmHNa8AAkniG.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
-      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED",
+      "license_evidence": {
+        "catalog": "https://pangrampangram.com/products/fsp",
+        "terms": "https://pangrampangram.com/fr/pages/faq",
+        "scope": "App embedding requires separate app license; no purchase authorized"
+      }
     },
     {
       "id": "FONT-072",
@@ -1190,14 +1210,19 @@
       "batch": 2,
       "origin": "USER_SELECTED",
       "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "license": "COMMERCIAL_APP_LICENSE_REQUIRED",
       "previews": [
         "G_lg-FhaUAE7f6_.webp",
         "GR3THYgWEAA7QGR.webp"
       ],
       "category": "display",
       "category_status": "PRELIMINARY",
-      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED",
+      "license_evidence": {
+        "catalog": "https://pangrampangram.com/products/fsp",
+        "terms": "https://pangrampangram.com/fr/pages/faq",
+        "scope": "App embedding requires separate app license; no purchase authorized"
+      }
     },
     {
       "id": "FONT-073",
@@ -1205,13 +1230,18 @@
       "batch": 2,
       "origin": "USER_SELECTED",
       "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "license": "COMMERCIAL_APP_LICENSE_REQUIRED",
       "previews": [
         "G_lg-FhaUAE7f6_.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
-      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED",
+      "license_evidence": {
+        "catalog": "https://pangrampangram.com/products/fsp",
+        "terms": "https://pangrampangram.com/fr/pages/faq",
+        "scope": "App embedding requires separate app license; no purchase authorized"
+      }
     },
     {
       "id": "FONT-074",
@@ -1219,13 +1249,18 @@
       "batch": 2,
       "origin": "USER_SELECTED",
       "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "license": "COMMERCIAL_APP_LICENSE_REQUIRED",
       "previews": [
         "G_lg-FhaUAE7f6_.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
-      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED",
+      "license_evidence": {
+        "catalog": "https://pangrampangram.com/products/fsp",
+        "terms": "https://pangrampangram.com/fr/pages/faq",
+        "scope": "App embedding requires separate app license; no purchase authorized"
+      }
     },
     {
       "id": "FONT-075",
@@ -1312,15 +1347,19 @@
       "name": "Satoshi",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_IDENTIFIED_TERMS_REVIEW_REQUIRED",
+      "license": "ITF_FREE_FONT_LICENSE",
       "previews": [
         "G_lg-9taEAEMQ7A.webp",
         "HOi9b51bkAAegwo.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
-      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED",
+      "license_evidence": {
+        "source": "https://www.fontshare.com/fonts/satoshi",
+        "scope": "Closed source; embedding and redistribution terms not yet reviewed"
+      }
     },
     {
       "id": "FONT-080",
@@ -1418,13 +1457,18 @@
       "batch": 2,
       "origin": "USER_SELECTED",
       "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "license": "COMMERCIAL_APP_LICENSE_REQUIRED",
       "previews": [
         "HOi9c7QbAAAyrDN.webp"
       ],
       "category": "display",
       "category_status": "PRELIMINARY",
-      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED",
+      "license_evidence": {
+        "catalog": "https://pangrampangram.com/products/fsp",
+        "terms": "https://pangrampangram.com/fr/pages/faq",
+        "scope": "App embedding requires separate app license; no purchase authorized"
+      }
     },
     {
       "id": "FONT-087",
