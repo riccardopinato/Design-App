@@ -653,15 +653,20 @@
       "name": "Fahkwang",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg6oxakAAmJdi.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Fahkwang",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/fahkwang/OFL.txt",
+        "blob_sha": "c27c2eb20f2ca7aca11d0941a09b639f9701a0bf"
+      }
     },
     {
       "id": "FONT-042",
@@ -738,45 +743,60 @@
       "name": "Kodchasan",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg7vJa4AAQq52.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Kodchasan",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/kodchasan/OFL.txt",
+        "blob_sha": "c75485344270842444dd605b175664a92b94e056"
+      }
     },
     {
       "id": "FONT-048",
       "name": "Koulen",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg7vJa4AAQq52.webp"
       ],
       "category": "display",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Koulen",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/koulen/OFL.txt",
+        "blob_sha": "a46298d346400d37ed4c98571ec8663732b5cd7d"
+      }
     },
     {
       "id": "FONT-049",
       "name": "Krona One",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg7vJa4AAQq52.webp"
       ],
       "category": "display",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Krona+One",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/kronaone/OFL.txt",
+        "blob_sha": "b20023070a3dd2388c2b9f5189793faa3914d7a1"
+      }
     },
     {
       "id": "FONT-050",
@@ -797,45 +817,60 @@
       "name": "Lexend",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg7vJa4AAQq52.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Lexend",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/lexend/OFL.txt",
+        "blob_sha": "b1477aae6210797999bd5ad9c13bcae5fc98788b"
+      }
     },
     {
       "id": "FONT-052",
       "name": "Lexend Zetta",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg75BbYAAnRzl.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Lexend+Zetta",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/lexendzetta/OFL.txt",
+        "blob_sha": "b1477aae6210797999bd5ad9c13bcae5fc98788b"
+      }
     },
     {
       "id": "FONT-053",
       "name": "Libre Caslon Display",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg75BbYAAnRzl.webp"
       ],
       "category": "serif",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Libre+Caslon+Display",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/librecaslondisplay/OFL.txt",
+        "blob_sha": "80e580640e38632d712deebc31a592dee686ec92"
+      }
     },
     {
       "id": "FONT-054",
