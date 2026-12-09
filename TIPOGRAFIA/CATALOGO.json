@@ -7,13 +7,17 @@
       "batch": 1,
       "origin": "USER_SELECTED",
       "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "license": "COMMERCIAL_APP_LICENSE_REQUIRED",
       "previews": [
         "HY70TLOaYAAzVTT.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
-      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED",
+      "license_evidence": {
+        "source": "https://aeonik.devbuild.info/wp-content/uploads/2018/09/CoType-EULA-Applications.pdf",
+        "scope": "Foundry app licensing terms; exact edition and purchase required"
+      }
     },
     {
       "id": "FONT-002",
@@ -68,14 +72,19 @@
       "name": "Google Sans",
       "batch": 1,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "HY70UbQboAAg2HV.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
-      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/googlesans/OFL.txt",
+        "blob_sha": "035131accc0d7bc0ec5880f906800ebe1b1f854f"
+      }
     },
     {
       "id": "FONT-006",
@@ -146,14 +155,18 @@
       "batch": 1,
       "origin": "USER_SELECTED",
       "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "license": "COMMERCIAL_APP_LICENSE_REQUIRED",
       "previews": [
         "HZBucVRa0AAcBJ9.webp",
         "G_lg80dbkAAHBBU.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
-      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED",
+      "license_evidence": {
+        "source": "https://typetype.org/licensing/",
+        "scope": "Foundry app licensing terms; exact edition and purchase required"
+      }
     },
     {
       "id": "FONT-011",
@@ -161,13 +174,17 @@
       "batch": 1,
       "origin": "USER_SELECTED",
       "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "license": "COMMERCIAL_APP_LICENSE_REQUIRED",
       "previews": [
         "HVDPL94a0AAXGw_.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
-      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED",
+      "license_evidence": {
+        "source": "https://weltkern.com/licensing-terms",
+        "scope": "Foundry app licensing terms; exact edition and purchase required"
+      }
     },
     {
       "id": "FONT-012",
@@ -550,7 +567,10 @@
       "license_candidate": "UNKNOWN_CHECK_REQUIRED",
       "license_evidence": {
         "source": "https://www.fontshare.com/fonts/clash-display",
-        "secondary": "https://fontier.ai/specimen/clash-display"
+        "secondary": "https://fontier.ai/specimen/clash-display",
+        "terms": "https://www.fontshare.com/licenses/itf-ffl",
+        "secondary_review": "https://fontier.ai/specimen/clash-display",
+        "scope": "Own app embedding permitted under reviewed secondary account of FFL 2.0; exact download EULA still required; no standalone redistribution or modification"
       }
     },
     {
@@ -1362,7 +1382,9 @@
       "license_candidate": "UNKNOWN_CHECK_REQUIRED",
       "license_evidence": {
         "source": "https://www.fontshare.com/fonts/satoshi",
-        "scope": "Closed source; embedding and redistribution terms not yet reviewed"
+        "scope": "Own app embedding permitted under reviewed secondary account of FFL 2.0; exact download EULA still required; no standalone redistribution or modification",
+        "terms": "https://www.fontshare.com/licenses/itf-ffl",
+        "secondary_review": "https://fontier.ai/specimen/satoshi"
       }
     },
     {
