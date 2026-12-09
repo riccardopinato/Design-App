@@ -105,8 +105,8 @@
       "name": "Figtree",
       "batch": 1,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "HZBub0taEAADT7F.webp",
         "G_lg6oxakAAmJdi.webp"
@@ -114,7 +114,12 @@
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Figtree",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/figtree/OFL.txt",
+        "blob_sha": "80b12bb3d0c0942676657ef6d125daf4a1e1346d"
+      }
     },
     {
       "id": "FONT-009",
@@ -455,15 +460,20 @@
       "name": "Instrument Serif",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg5iuaIAA2kt6.webp"
       ],
       "category": "serif",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Instrument+Serif",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/instrumentserif/OFL.txt",
+        "blob_sha": "669ce7917bec662fcf7244d37f49c4277f6fbd73"
+      }
     },
     {
       "id": "FONT-033",
@@ -836,15 +846,20 @@
       "name": "Inter",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg80dbkAAHBBU.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Inter",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/inter/OFL.txt",
+        "blob_sha": "21f6aff961064c2e429f570995e446bcdd555422"
+      }
     },
     {
       "id": "FONT-059",
@@ -880,15 +895,20 @@
       "name": "Manrope",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg8_MbwAASa-p.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Manrope",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/manrope/OFL.txt",
+        "blob_sha": "e271172a9ed0cddc895aabb6509f1c7d880b492d"
+      }
     },
     {
       "id": "FONT-062",
@@ -995,15 +1015,20 @@
       "name": "Plus Jakarta Sans",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg942awAA6SaT.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Plus+Jakarta+Sans",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/plusjakartasans/OFL.txt",
+        "blob_sha": "ea69b0ca12a02556c436680ea0a159efb7a748fa"
+      }
     },
     {
       "id": "FONT-070",
@@ -1256,15 +1281,20 @@
       "name": "Young Serif",
       "batch": 3,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "HP2VZ8ObQAA30MG.webp"
       ],
       "category": "serif",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Young+Serif",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/youngserif/OFL.txt",
+        "blob_sha": "b2a30e42dcbdcb4c70cd83e7dd70e472fef04b7a"
+      }
     },
     {
       "id": "FONT-088",
@@ -1285,30 +1315,40 @@
       "name": "Bricolage Grotesque",
       "batch": 3,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "HRYE1EpbIAAxPNG.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Bricolage+Grotesque",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/bricolagegrotesque/OFL.txt",
+        "blob_sha": "a397658a5c4ab27c349964553b7caca61a4346f6"
+      }
     },
     {
       "id": "FONT-090",
       "name": "Crimson Pro",
       "batch": 3,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "HRYE1fWbQAE0Wgv.webp"
       ],
       "category": "serif",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Crimson+Pro",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/crimsonpro/OFL.txt",
+        "blob_sha": "6a7d97cd277b519a8bd3d38fcc56b5a133ac8354"
+      }
     },
     {
       "id": "FONT-091",
