@@ -314,30 +314,40 @@
       "name": "Almarai",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg4bNa0AAnCzB.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Almarai",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/almarai/OFL.txt",
+        "blob_sha": "64d2c284b0e3aa76c15540d7265102ff2b8ebf7e"
+      }
     },
     {
       "id": "FONT-023",
       "name": "Anton",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg4lSacAAYS_5.webp"
       ],
       "category": "display",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Anton",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/anton/OFL.txt",
+        "blob_sha": "93feddee37145696e123ea65a6772cab09663f9e"
+      }
     },
     {
       "id": "FONT-024",
@@ -358,15 +368,20 @@
       "name": "Balsamiq Sans",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg4lSacAAYS_5.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Balsamiq+Sans",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/balsamiqsans/OFL.txt",
+        "blob_sha": "db2a8bc6fabe834f14131d950fdbc99706ee45b2"
+      }
     },
     {
       "id": "FONT-026",
@@ -387,30 +402,40 @@
       "name": "Be Vietnam Pro",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg4lSacAAYS_5.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/bevietnampro/OFL.txt",
+        "blob_sha": "9e2c1177b1e7b9b2f63e122d37f8c21bc5dddc65"
+      }
     },
     {
       "id": "FONT-028",
       "name": "Bebas Neue",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg5iuaIAA2kt6.webp"
       ],
       "category": "display",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Bebas+Neue",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/bebasneue/OFL.txt",
+        "blob_sha": "da9571488f44176ef90d7f10c0f402c8be74db67"
+      }
     },
     {
       "id": "FONT-029",
@@ -445,15 +470,20 @@
       "name": "Big Shoulders Display",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg5iuaIAA2kt6.webp"
       ],
       "category": "display",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Big+Shoulders+Display",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/bigshouldersdisplay/OFL.txt",
+        "blob_sha": "b5a4e0dff07361d6a5da5d7bb403796d3e08a8be"
+      }
     },
     {
       "id": "FONT-032",
@@ -480,15 +510,20 @@
       "name": "Cinzel",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg5uEbQAE21iF.webp"
       ],
       "category": "serif",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Cinzel",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/cinzel/OFL.txt",
+        "blob_sha": "afdfd1412be934fe7cc40a5a2c5e06e354c44dcf"
+      }
     },
     {
       "id": "FONT-034",
@@ -509,15 +544,20 @@
       "name": "Darker Grotesque",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg5uEbQAE21iF.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Darker+Grotesque",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/darkergrotesque/OFL.txt",
+        "blob_sha": "e39d2c15c4fee23919c8df1078543f3ffd266b55"
+      }
     },
     {
       "id": "FONT-036",
