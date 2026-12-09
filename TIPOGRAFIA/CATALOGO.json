@@ -1160,14 +1160,20 @@
       "name": "Overused Grotesk",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg942awAA6SaT.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
-      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "RandomMaerks/Overused-Grotesk",
+        "path": "LICENSE.txt",
+        "blob_sha": "82c731d9c27cb84b27f39a848d3597af27189d60"
+      },
+      "technical_note": "Upstream pre-1.0 development; pin release and test metrics before adoption."
     },
     {
       "id": "FONT-069",
