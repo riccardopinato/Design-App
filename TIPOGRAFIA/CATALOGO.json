@@ -572,7 +572,12 @@
       "category": "display",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Dela+Gothic",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "alias_candidate": "Dela Gothic One",
+      "license_candidate_evidence": {
+        "path": "ofl/delagothicone/OFL.txt",
+        "blob_sha": "87fae845f60599624117220cf9477a0eca0785c2"
+      }
     },
     {
       "id": "FONT-037",
@@ -911,15 +916,20 @@
       "name": "Manjari",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg75BbYAAnRzl.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Manjari",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/manjari/OFL.txt",
+        "blob_sha": "96219bf14f4c3a1b55b3037ed7c93f7d91ff84c4"
+      }
     },
     {
       "id": "FONT-057",
@@ -1034,15 +1044,20 @@
       "name": "Michroma",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg8_MbwAASa-p.webp"
       ],
       "category": "display",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Michroma",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/michroma/OFL.txt",
+        "blob_sha": "2d0610cd97822b7b638c99f6e089ce664954de00"
+      }
     },
     {
       "id": "FONT-064",
@@ -1091,15 +1106,20 @@
       "name": "Oswald",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg942awAA6SaT.webp"
       ],
       "category": "display",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Oswald",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/oswald/OFL.txt",
+        "blob_sha": "4d4e319b6114be0174e6de5d8090408f78dc65b8"
+      }
     },
     {
       "id": "FONT-068",
@@ -1212,15 +1232,20 @@
       "name": "Questrial",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg-FhaUAE7f6_.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Questrial",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/questrial/OFL.txt",
+        "blob_sha": "48d2cb52aa90f50b0e4d6792bb9c3a910e94425e"
+      }
     },
     {
       "id": "FONT-076",
@@ -1247,15 +1272,20 @@
       "name": "Rubik One",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg-9taEAEMQ7A.webp"
       ],
       "category": "display",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Rubik+One",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/rubikone/OFL.txt",
+        "blob_sha": "23c43933cabba3e59c8cc0ba3b8f0189f0230528"
+      }
     },
     {
       "id": "FONT-078",
@@ -1311,15 +1341,20 @@
       "name": "Unbounded",
       "batch": 2,
       "origin": "USER_SELECTED",
-      "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "status": "LICENSE_TEXT_VERIFIED_ASSET_NOT_ADMITTED",
+      "license": "OFL-1.1",
       "previews": [
         "G_lg_Kda4AEaZ4t.webp"
       ],
       "category": "display",
       "category_status": "PRELIMINARY",
       "source_candidate": "https://fonts.google.com/specimen/Unbounded",
-      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED",
+      "license_evidence": {
+        "repository": "google/fonts",
+        "path": "ofl/unbounded/OFL.txt",
+        "blob_sha": "1c7db28325aa3a1e8bd8978ef1d760daf3bb357b"
+      }
     },
     {
       "id": "FONT-082",
