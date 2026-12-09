@@ -1451,13 +1451,18 @@
       "batch": 2,
       "origin": "USER_SELECTED",
       "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "license": "COMMERCIAL_APP_LICENSE_REQUIRED",
       "previews": [
         "G_lg_Kda4AEaZ4t.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
-      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED",
+      "license_evidence": {
+        "source": "https://fonts.adobe.com/fonts/termina/",
+        "terms": "https://helpx.adobe.com/fonts/web/font-licensing/font-licensing.html",
+        "scope": "App license offered separately; exact purchased EULA required"
+      }
     },
     {
       "id": "FONT-084",
@@ -1708,13 +1713,18 @@
       "batch": 3,
       "origin": "USER_SELECTED",
       "status": "REFERENCE_ONLY",
-      "license": "UNVERIFIED",
+      "license": "COMMERCIAL_APP_LICENSE_REQUIRED",
       "previews": [
         "GZouTH4X0A8ulG7.webp"
       ],
       "category": "sans_or_unclassified",
       "category_status": "PRELIMINARY",
-      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED",
+      "license_evidence": {
+        "source": "https://slussen-font.eu/",
+        "terms": "https://www.myfonts.com/collections/slussen-font-blaze-type",
+        "scope": "App license offered separately; exact purchased EULA required"
+      }
     },
     {
       "id": "FONT-100",
