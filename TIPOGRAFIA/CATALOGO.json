@@ -10,7 +10,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "HY70TLOaYAAzVTT.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-002",
@@ -21,7 +24,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "HY70TldbIAAIs4o.webp"
-      ]
+      ],
+      "category": "display",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-003",
@@ -32,7 +38,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "HY70T34bwAATpfv.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-004",
@@ -44,7 +53,10 @@
       "previews": [
         "HY70UKKasAArPKE.webp",
         "HOaCmHNaEAA0ef_.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-005",
@@ -55,7 +67,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "HY70UbQboAAg2HV.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-006",
@@ -66,7 +81,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "HZBubOxaEAAv90-.webp"
-      ]
+      ],
+      "category": "serif",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-007",
@@ -77,7 +95,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "HZBubiLbMAAHVhZ.webp"
-      ]
+      ],
+      "category": "display",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-008",
@@ -89,7 +110,11 @@
       "previews": [
         "HZBub0taEAADT7F.webp",
         "G_lg6oxakAAmJdi.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Figtree",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-009",
@@ -100,7 +125,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "HZBucE3aIAAmbXd.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-010",
@@ -112,7 +140,10 @@
       "previews": [
         "HZBucVRa0AAcBJ9.webp",
         "G_lg80dbkAAHBBU.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-011",
@@ -123,7 +154,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "HVDPL94a0AAXGw_.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-012",
@@ -134,7 +168,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "HVDPMVwaAAANosK.webp"
-      ]
+      ],
+      "category": "display",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-013",
@@ -145,7 +182,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "HVDPM9PbkAADI7I.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-014",
@@ -156,7 +196,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "HVNhccdbsAEwtcX.webp"
-      ]
+      ],
+      "category": "display",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-015",
@@ -169,7 +212,10 @@
         "HVNhcwbbIAAzF3g.webp",
         "G_lg_Kda4AEaZ4t.webp",
         "HOuPwKwbkAA4TID.webp"
-      ]
+      ],
+      "category": "serif",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-016",
@@ -181,7 +227,10 @@
       "previews": [
         "HVNhdFRbwAAalqb.webp",
         "HOuP2JBaoAAryQk.webp"
-      ]
+      ],
+      "category": "serif",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-017",
@@ -194,7 +243,10 @@
         "HVNhdWMaYAAed_J.webp",
         "G_lg_Kda4AEaZ4t.webp",
         "HOuP1GIaAAAIuOo.webp"
-      ]
+      ],
+      "category": "serif",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-018",
@@ -205,7 +257,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg4bNa0AAnCzB.webp"
-      ]
+      ],
+      "category": "serif",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-019",
@@ -216,7 +271,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg4bNa0AAnCzB.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-020",
@@ -227,7 +285,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg4bNa0AAnCzB.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-021",
@@ -238,7 +299,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg4bNa0AAnCzB.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-022",
@@ -249,7 +313,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg4bNa0AAnCzB.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Almarai",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-023",
@@ -260,7 +328,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg4lSacAAYS_5.webp"
-      ]
+      ],
+      "category": "display",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Anton",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-024",
@@ -271,7 +343,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg4lSacAAYS_5.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-025",
@@ -282,7 +357,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg4lSacAAYS_5.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Balsamiq+Sans",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-026",
@@ -293,7 +372,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg4lSacAAYS_5.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-027",
@@ -304,7 +386,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg4lSacAAYS_5.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-028",
@@ -315,7 +401,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg5iuaIAA2kt6.webp"
-      ]
+      ],
+      "category": "display",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Bebas+Neue",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-029",
@@ -326,7 +416,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg5iuaIAA2kt6.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-030",
@@ -337,7 +430,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg5iuaIAA2kt6.webp"
-      ]
+      ],
+      "category": "serif",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-031",
@@ -348,7 +444,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg5iuaIAA2kt6.webp"
-      ]
+      ],
+      "category": "display",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Big+Shoulders+Display",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-032",
@@ -359,7 +459,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg5iuaIAA2kt6.webp"
-      ]
+      ],
+      "category": "serif",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Instrument+Serif",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-033",
@@ -370,7 +474,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg5uEbQAE21iF.webp"
-      ]
+      ],
+      "category": "serif",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Cinzel",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-034",
@@ -381,7 +489,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg5uEbQAE21iF.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-035",
@@ -392,7 +503,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg5uEbQAE21iF.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Darker+Grotesque",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-036",
@@ -403,7 +518,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg5uEbQAE21iF.webp"
-      ]
+      ],
+      "category": "display",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Dela+Gothic",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-037",
@@ -414,7 +533,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg5uEbQAE21iF.webp"
-      ]
+      ],
+      "category": "display",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-038",
@@ -425,7 +547,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg6oxakAAmJdi.webp"
-      ]
+      ],
+      "category": "serif",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/DM+Serif+Display",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-039",
@@ -436,7 +562,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg6oxakAAmJdi.webp"
-      ]
+      ],
+      "category": "monospace",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/DM+Mono",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-040",
@@ -447,7 +577,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg6oxakAAmJdi.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/DM+Sans",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-041",
@@ -458,7 +592,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg6oxakAAmJdi.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Fahkwang",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-042",
@@ -469,7 +607,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg61Ga4AAdUBW.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-043",
@@ -480,7 +621,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg61Ga4AAdUBW.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-044",
@@ -491,7 +635,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg61Ga4AAdUBW.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-045",
@@ -502,7 +649,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg61Ga4AAdUBW.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-046",
@@ -513,7 +663,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg61Ga4AAdUBW.webp"
-      ]
+      ],
+      "category": "display",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-047",
@@ -524,7 +677,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg7vJa4AAQq52.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Kodchasan",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-048",
@@ -535,7 +692,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg7vJa4AAQq52.webp"
-      ]
+      ],
+      "category": "display",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Koulen",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-049",
@@ -546,7 +707,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg7vJa4AAQq52.webp"
-      ]
+      ],
+      "category": "display",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Krona+One",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-050",
@@ -557,7 +722,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg7vJa4AAQq52.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-051",
@@ -568,7 +736,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg7vJa4AAQq52.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Lexend",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-052",
@@ -579,7 +751,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg75BbYAAnRzl.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Lexend+Zetta",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-053",
@@ -590,7 +766,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg75BbYAAnRzl.webp"
-      ]
+      ],
+      "category": "serif",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Libre+Caslon+Display",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-054",
@@ -601,7 +781,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg75BbYAAnRzl.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-055",
@@ -612,7 +795,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg75BbYAAnRzl.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Urbanist",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-056",
@@ -623,7 +810,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg75BbYAAnRzl.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Manjari",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-057",
@@ -634,7 +825,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg80dbkAAHBBU.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Montserrat",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-058",
@@ -645,7 +840,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg80dbkAAHBBU.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Inter",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-059",
@@ -656,7 +855,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg80dbkAAHBBU.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Poppins",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-060",
@@ -667,7 +870,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg80dbkAAHBBU.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-061",
@@ -678,7 +884,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg8_MbwAASa-p.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Manrope",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-062",
@@ -689,7 +899,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg8_MbwAASa-p.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-063",
@@ -700,7 +913,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg8_MbwAASa-p.webp"
-      ]
+      ],
+      "category": "display",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Michroma",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-064",
@@ -711,7 +928,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg8_MbwAASa-p.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-065",
@@ -722,7 +942,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg8_MbwAASa-p.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-066",
@@ -733,7 +956,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg942awAA6SaT.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-067",
@@ -744,7 +970,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg942awAA6SaT.webp"
-      ]
+      ],
+      "category": "display",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Oswald",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-068",
@@ -755,7 +985,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg942awAA6SaT.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-069",
@@ -766,7 +999,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg942awAA6SaT.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Plus+Jakarta+Sans",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-070",
@@ -777,7 +1014,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg942awAA6SaT.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-071",
@@ -789,7 +1029,10 @@
       "previews": [
         "G_lg-FhaUAE7f6_.webp",
         "HOaCmHNa8AAkniG.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-072",
@@ -801,7 +1044,10 @@
       "previews": [
         "G_lg-FhaUAE7f6_.webp",
         "GR3THYgWEAA7QGR.webp"
-      ]
+      ],
+      "category": "display",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-073",
@@ -812,7 +1058,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg-FhaUAE7f6_.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-074",
@@ -823,7 +1072,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg-FhaUAE7f6_.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-075",
@@ -834,7 +1086,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg-FhaUAE7f6_.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Questrial",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-076",
@@ -845,7 +1101,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg-9taEAEMQ7A.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Raleway",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-077",
@@ -856,7 +1116,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg-9taEAEMQ7A.webp"
-      ]
+      ],
+      "category": "display",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Rubik+One",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-078",
@@ -867,7 +1131,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg-9taEAEMQ7A.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Rubik",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-079",
@@ -879,7 +1147,10 @@
       "previews": [
         "G_lg-9taEAEMQ7A.webp",
         "HOi9b51bkAAegwo.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-080",
@@ -890,7 +1161,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg-9taEAEMQ7A.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-081",
@@ -901,7 +1175,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg_Kda4AEaZ4t.webp"
-      ]
+      ],
+      "category": "display",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Unbounded",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-082",
@@ -912,7 +1190,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg_Kda4AEaZ4t.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-083",
@@ -923,7 +1204,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "G_lg_Kda4AEaZ4t.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-084",
@@ -934,7 +1218,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "HOaCmHFbIAAn5Mf.webp"
-      ]
+      ],
+      "category": "display",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-085",
@@ -945,7 +1232,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "HOaCmHKb0AA4BQc.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-086",
@@ -956,7 +1246,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "HOi9c7QbAAAyrDN.webp"
-      ]
+      ],
+      "category": "display",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-087",
@@ -967,7 +1260,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "HP2VZ8ObQAA30MG.webp"
-      ]
+      ],
+      "category": "serif",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Young+Serif",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-088",
@@ -978,7 +1275,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "HP2VbLvaUAEUYKz.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-089",
@@ -989,7 +1289,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "HRYE1EpbIAAxPNG.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Bricolage+Grotesque",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-090",
@@ -1000,7 +1304,11 @@
       "license": "UNVERIFIED",
       "previews": [
         "HRYE1fWbQAE0Wgv.webp"
-      ]
+      ],
+      "category": "serif",
+      "category_status": "PRELIMINARY",
+      "source_candidate": "https://fonts.google.com/specimen/Crimson+Pro",
+      "license_candidate": "OFL_OR_OTHER_OPEN_LICENSE_CHECK_REQUIRED"
     },
     {
       "id": "FONT-091",
@@ -1011,7 +1319,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "HRYE14wa8AACQao.webp"
-      ]
+      ],
+      "category": "serif",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-092",
@@ -1022,7 +1333,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "HRYE2Qwa0AA5vNf.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-093",
@@ -1033,7 +1347,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "HOuP2lqbMAA8XAT.webp"
-      ]
+      ],
+      "category": "serif",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-094",
@@ -1044,7 +1361,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "GWZ3x7qWoAAzwW-.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-095",
@@ -1055,7 +1375,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "GWZ3xtmXgAA4tq9.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-096",
@@ -1066,7 +1389,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "GR3THHuW8AAE_aG.webp"
-      ]
+      ],
+      "category": "display",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-097",
@@ -1077,7 +1403,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "GR3THruWwAAVFfb.webp"
-      ]
+      ],
+      "category": "display",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-098",
@@ -1088,7 +1417,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "GZouSxfWYAk9CQz.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-099",
@@ -1099,7 +1431,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "GZouTH4X0A8ulG7.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     },
     {
       "id": "FONT-100",
@@ -1110,7 +1445,10 @@
       "license": "UNVERIFIED",
       "previews": [
         "GZouTXIWgBI7_oS.webp"
-      ]
+      ],
+      "category": "sans_or_unclassified",
+      "category_status": "PRELIMINARY",
+      "license_candidate": "UNKNOWN_CHECK_REQUIRED"
     }
   ],
   "cover_images": [
